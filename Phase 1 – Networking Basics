@@ -1,0 +1,15 @@
+ Day 1 – Networking Fundamentals (SOC View)
+ 
+
+1. TCP vs UDP
+TCP is reliable, connection-based, ordered, and slower, making it easier to monitor and log.
+UDP is fast, connectionless, unordered, and provides no delivery guarantee, which makes it harder to track and often abused by attackers.
+
+2. Why ports matter in security
+Ports identify which service or application is running on a system. Open or exposed ports increase the attack surface and are common attack targets.
+
+3. tracert command
+Tracert shows the network path (hops) that traffic takes from the source system to the destination and helps identify routing or connectivity issues.
+
+4. SOC red flag
+An internal PC connecting to an unknown external IP address can indicate suspicious or malicious activity.
